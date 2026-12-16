@@ -70,7 +70,7 @@ services:
   backend:
     # <Your registry> 를 본인의 GitHub 계정/조직명으로 바꾸세요.
     #image: ghcr.io/<Your registry>/todo-gemini-agent-workflow:prod
-    image: ghcr.io/cstpeace0191/todo-gemini-agent-workflow:prod
+    image: ghcr.io/yoonhaejeong/todo-gemini-agent-workflow:prod
     ports:
       - 3000:3000
     expose:
